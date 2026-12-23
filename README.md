@@ -1,4 +1,4 @@
-# LEFT4 MINE 2 1.21.1-3.0.0 — NeoForge Gradle 项目（反编译重建）（暂时闭源）
+# LEFT4 MINE 2 1.21.1 — NeoForge Gradle 项目（反编译重建）（暂时闭源）
 
 本工程由 `[求生之路] left2mine-1.21.1-2.0.8.jar` 使用DeepSeek哈尼尔斯反编译出的源码整理而来，目前暂时闭源。
 
